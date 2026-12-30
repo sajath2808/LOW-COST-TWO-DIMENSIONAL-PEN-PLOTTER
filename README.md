@@ -37,7 +37,9 @@ Digital outline → motion commands → controller → motor drivers → X–Y m
 
 ## Demo
 
-[Watch the demo video](pen-plotter-demo.mp4)
+https://github.com/user-attachments/assets/afab67c6-7c73-4f02-8f6f-001eb44dc8de
+
+[Open the video file](pen-plotter-demo.mp4)
 
 ## Report
 
