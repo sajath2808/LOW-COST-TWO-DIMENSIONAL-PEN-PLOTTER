@@ -1,1 +1,5 @@
-# LOW-COST-TWO-DIMENSIONAL-PEN-PLOTTER
+# Low-Cost Two-Dimensional Pen Plotter
+
+## Demo
+
+[Watch the demo video](pen-plotter-demo.mp4)
